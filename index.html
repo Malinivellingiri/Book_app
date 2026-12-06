@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book World</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="head">
+    <center>
+        <h1>Welcome to Book World </h1>
+    </center>
+    </div>
+    
+    <br>
+    
+    <div class="para">
+        <center> <h3>Explore the World of Books</h3>
+           <p>Welcome to Book World, a place where you can explore a wide range of books from various genres. Whether you're a fan of fiction, non-fiction, mystery, romance, or science fiction, we have something for everyone. Our collection is constantly updated with the latest releases and timeless classics. Dive into the world of literature and discover your next favorite read!</p>
+        </center>
+    </div>
+    
+    <br>
+
+    <div class="container">
+        <div class="bookcontainer">
+             <h2>Life Lesson</h2>
+             <h4>Malini</h4>
+             <p>Life Lesson is a captivating book that delves into the intricacies of human experiences and the valuable lessons we learn along the way. Through compelling narratives and thought-provoking insights, this book encourages readers to reflect on their own lives and embrace personal growth. Whether you're seeking inspiration or a deeper understanding of life's challenges, Life Lesson offers a meaningful journey of self-discovery.</p>
+             <button onclick="deleteBook(event)">Delete</button>
+        </div>
+
+    </div>
+    
+    <div class="popoverlay"> </div>
+
+    <div class="popbox"> 
+     <h2>Add Book</h2>
+     <form>
+        <input type="text" placeholder="Book Title" id="booktitle">
+        <input type="text" placeholder="Author Name" id="authorname">
+        <textarea placeholder="Description" id="bookdescription"></textarea>
+        <button id="addbook">ADD</button>
+        <button id="cancelbook">CANCEL</button>
+     </form>
+    </div>
+
+    <button class="addbtn" id="addbtnpopup">+</button>
+</body>
+</html>
